@@ -25,7 +25,8 @@
 * /idea/:id (get, post, put, delete).
 
 ** model: **
-const ideasSchema = new Schema({
+
+`const ideasSchema = new Schema({
   name: {
     type: String,
   },
@@ -40,5 +41,5 @@ const ideasSchema = new Schema({
     type: Boolean,
     default: false
   }
-},{timestamps: true});
+},{timestamps: true});`
 
