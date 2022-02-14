@@ -24,7 +24,7 @@
 * /ideas (get)
 * /idea/:id (get, post, put, delete).
 
-** model: **
+**model:**
 
 `const ideasSchema = new Schema({
   name: {
