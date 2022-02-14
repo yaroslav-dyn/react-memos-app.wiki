@@ -21,4 +21,24 @@
 
 ***
 
+* /ideas (get)
+* /idea/:id (get, post, put, delete).
+
+** model: **
+const ideasSchema = new Schema({
+  name: {
+    type: String,
+  },
+  text: {
+    type: String,
+  },
+  group: {
+    type: String,
+    required: [true, 'Name field is required'],
+  },
+  isDefault: {
+    type: Boolean,
+    default: false
+  }
+},{timestamps: true});
 
