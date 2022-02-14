@@ -1,9 +1,9 @@
 ###  Server API URL: https://memo-silver-app.herokuapp.com/
 
 * /memos (get)
-* /memos/:id (get, post put, delete).
+* /memos/:id (get, post, put, delete).
 
-**model: **
+**model:**
 
 `const NotifSchema = new Schema({
   name: {
