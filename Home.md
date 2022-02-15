@@ -1,1 +1,2 @@
-Welcome to the react-memos-app wiki!
+## Welcome to the react-memos-app wiki!
+Link to API documentation [here](https://github.com/yaroslav-dyn/react-memos-app/wiki/API)
